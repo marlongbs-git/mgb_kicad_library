@@ -135,7 +135,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "NMOS N-MOS"
+		(property "ki_keywords" "!NMOS !N-MOS !MOS"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -504,7 +504,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "PMOS P-MOS"
+		(property "ki_keywords" "!PMOS !P-MOS !MOS"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
